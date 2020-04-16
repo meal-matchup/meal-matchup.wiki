@@ -1,1 +1,1 @@
-Test
+* [Getting Started](https://github.com/meal-matchup/meal-matchup/wiki/Getting-Started)
