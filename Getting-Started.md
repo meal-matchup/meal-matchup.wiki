@@ -25,13 +25,21 @@ $ git checkout -b junk/{myname} dev
 Then, make sure to add your environment variables. This enables Firebase to work. You will need to create two files: `.env.development` and `.env.production`. Despite their names, **use the sandbox configuration variables for both files**. You can find the values for these variables on Firebase.
 
 ```
-GATSBY_FIREBASE_API_KEY=
-GATSBY_FIREBASE_AUTH_DOMAIN=
-GATSBY_FIREBASE_DATABASE_URL=
-GATSBY_FIREBASE_PROJECT_ID=
-GATSBY_FIREBASE_STORAGE_BUCKET=
-GATSBY_FIREBASE_MESSAGING_SENDER_ID=
-GATSBY_FIREBASE_APP_ID=
+PROD_FIREBASE_API_KEY=
+PROD_FIREBASE_AUTH_DOMAIN=
+PROD_FIREBASE_DATABASE_URL=
+PROD_FIREBASE_PROJECT_ID=
+PROD_FIREBASE_STORAGE_BUCKET=
+PROD_FIREBASE_MESSAGING_SENDER_ID=
+PROD_FIREBASE_APP_ID=
+
+DEV_FIREBASE_API_KEY=
+DEV_FIREBASE_AUTH_DOMAIN=
+DEV_FIREBASE_DATABASE_URL=
+DEV_FIREBASE_PROJECT_ID=
+DEV_FIREBASE_STORAGE_BUCKET=
+DEV_FIREBASE_MESSAGING_SENDER_ID=
+DEV_FIREBASE_APP_ID=
 ```
 
 Finally, you can run the app on your machine!
