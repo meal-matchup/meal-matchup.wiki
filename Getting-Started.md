@@ -1,4 +1,23 @@
-# Set Up Your Development Environment
+## Read up on Gatsby and Firebase
+
+This projects makes heavy use of both Gatsby and Firebase. Please read up on these! I also highly recommend you make your own test projects to play around with and get familiar with these.
+
+Reading up on Gatsby is especially important as it explains how all of the folders work and how routes and components are used.
+
+Just to quickly share (since people do skim), files in `src/pages` will be turned into routes. This means, if you create `src/pages/mypage.tsx`, you can visit `localhost:8000/mypage` and the content of your file will be rendered. This works for nested pages as well. For example, `src/pages/app/entry.tsx` is visible at `localhost:8000/app/entry`.
+
+**All components should be placed in the `src/components` folder!** Components for the app should be in the `src/components/App` folder and components for the site should be in the `src/components/Site` folder.
+
+* Gatsby: https://www.gatsbyjs.org/
+* Firebase: https://firebase.google.com/docs/reference/js
+
+## Understand how we name functions and files
+
+* **All components are named in `PascalCase`**. So, a header component will be called `Header.tsx` and a new page component will be called `NewPage.tsx`
+* **Component classes and functions are named in PascalCase** and they should be the same as the file name. So, a file named `**Header**.tsx` will also have `class **Header** extends React.Component {` in there declaring the class.
+* **Everything else is named in `kebab-case`** meaning words are lowercase separated by a dash. E.g., `my-page.tsx` or `gatsby-config.js`
+
+## Set Up Your Development Environment
 
 Pull the entire repository to your local machine. This is as easy as running the following code in your preferred location.
 
