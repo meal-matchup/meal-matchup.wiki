@@ -17,7 +17,7 @@ Just to quickly share (since people do skim), files in `src/pages` will be turne
 * **Component classes and functions are named in PascalCase** and they should be the same as the file name. So, a file named `**Header**.tsx` will also have `class **Header** extends React.Component {` in there declaring the class.
 * **Everything else is named in `kebab-case`** meaning words are lowercase separated by a dash. E.g., `my-page.tsx` or `gatsby-config.js`
 
-## Set Up Your Development Environment
+## Set up your development environment
 
 Pull the entire repository to your local machine. This is as easy as running the following code in your preferred location.
 
