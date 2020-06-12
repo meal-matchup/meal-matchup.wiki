@@ -16,11 +16,12 @@ Instead, we use Functions' built-in "config" to save these as environment variab
 
 ### Install `firebase-cli`
 
-If you can't run `firebase init` on your computer, you must first install the `firebase-cli`.
+If you can't run `firebase init` on your computer, you must first install the `firebase-cli` and then `cd` into the project directory.
 
 ```bash
 $ npm install -g firebase-cli
 $ firebase login
+$ firebase use default
 ```
 
 This should get you up and running.
