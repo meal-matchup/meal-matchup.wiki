@@ -36,7 +36,7 @@ If you don't receive an error, that should have worked. Test it out!
 
 4. Run `firebase functions:config:get > .runtimeconfig.json`
 
-Now, compare the `.runtimeconfig.json` file to `.test-runtimeconfig.json`. Right now, they should each have a key called `sk` with matching data (the test file will have more data that we will add next)
+Now, compare the `.runtimeconfig.json` file to `.test-runtimeconfig.json`. Right now, they should each have a key called `sk` with matching data (the test file will have more data that we will add next).
 
 If everything looks right, we can add the last remaining variables. For the following functions, replace `XXX` with the data from `.test-runtimeconfig.json` inside the double-quotes.
 
