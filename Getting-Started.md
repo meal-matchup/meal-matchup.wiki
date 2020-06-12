@@ -22,7 +22,7 @@ Make sure to then checkout to the branch you will be working on. See the workflo
 $ git checkout -b junk/{myname} dev
 ```
 
-Then, make sure to add your environment variables. This enables Firebase to work. You will need to create two files: `.env.development` and `.env.production`. Despite their names, **use the sandbox configuration variables for both files**. You can find the values for these variables on Firebase.
+Then, make sure to add your environment variables. This enables Firebase to work. You will need to create two files: `.env.development` and `.env.production`. Despite their names, **use the sandbox configuration variables for both files**. You can find the values for these variables on Firebase and in our team Google Drive.
 
 ```
 PROD_FIREBASE_API_KEY=
