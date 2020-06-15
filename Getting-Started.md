@@ -33,6 +33,13 @@ $ git checkout dev
 $ git pull
 ```
 
+Finally, download `sk.json`, `.test-runtimeconfig.json`, `.env.development`, and `.env.production` from our Google Drive. Place these files in the project folder like this:
+
+* `/.env.development`
+* `/.env.production`
+* `/functions/.test-runtimeconfig.json`
+* `/functions/sk.json`
+
 Make sure to then checkout to the branch you will be working on. See the workflow for a more detailed explanation.
 
 **To get started, I would recommend starting a branch to play around with:**
